@@ -18,15 +18,23 @@ window.SITE = {
   ],
   "bodies": [
     [
-      "juan",
-      "卷"
+      "benji",
+      "本纪"
+    ],
+    [
+      "zhi",
+      "志"
+    ],
+    [
+      "liezhuan",
+      "列传"
     ]
   ],
   "chapterWord": "篇",
-  "catalogTitle": "共 325 篇目录",
+  "catalogTitle": "共 360 篇目录",
   "readerTabLabel": "篇",
   "seriesTitle": "二十四史深度本体论",
-  "totalChapters": 325,
+  "totalChapters": 360,
   "totalVolumes": 200,
   "heroMetaBase": "6 轴 × 7 层正交本体",
   "bodyNote": "唐实录国史为据，保存原始材料最多。",
