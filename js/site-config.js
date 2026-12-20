@@ -28,13 +28,18 @@ window.SITE = {
     [
       "liezhuan",
       "列传"
+    ],
+    [
+      "zh_extra",
+      "白话附编"
     ]
   ],
   "chapterWord": "篇",
-  "catalogTitle": "共 360 篇目录",
+  "catalogTitle": "共 199 卷 · 白话附编 161 篇",
   "readerTabLabel": "篇",
+  "zhExtra": 161,
   "seriesTitle": "二十四史深度本体论",
-  "totalChapters": 360,
+  "totalChapters": 199,
   "totalVolumes": 200,
   "heroMetaBase": "6 轴 × 7 层正交本体",
   "bodyNote": "唐实录国史为据，保存原始材料最多。",
